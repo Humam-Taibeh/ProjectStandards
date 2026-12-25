@@ -6,13 +6,13 @@
 
 # Project Standards
 
-**One set of basic checks that my public projects run on every pull request.**
+**One set of basic checks that my projects run on every pull request.**
 
 [![Back to profile](https://img.shields.io/badge/%E2%86%90%20Profile-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Humam-Taibeh)
 [![Quick start](https://img.shields.io/badge/Quick%20start-0969da?style=for-the-badge)](#quick-start)
-[![Report a bug](https://img.shields.io/badge/Report%20a%20bug-b35900?style=for-the-badge)](https://github.com/Humam-Taibeh/project-standards/issues/new)
+[![Report a bug](https://img.shields.io/badge/Report%20a%20bug-b35900?style=for-the-badge)](https://github.com/Humam-Taibeh/ProjectStandards/issues/new)
 
-[![CI](https://github.com/Humam-Taibeh/project-standards/actions/workflows/ci.yml/badge.svg)](https://github.com/Humam-Taibeh/project-standards/actions/workflows/ci.yml)
+[![CI](https://github.com/Humam-Taibeh/ProjectStandards/actions/workflows/ci.yml/badge.svg)](https://github.com/Humam-Taibeh/ProjectStandards/actions/workflows/ci.yml)
 ![Python standard library](https://img.shields.io/badge/Python-standard_library_only-3776AB?logo=python&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -37,7 +37,7 @@ These are basic hygiene checks. They do not scan file contents for secrets, test
 ## Quick start
 
 Add `.github/workflows/standards.yml` to a repository, and replace `<commit-sha>` with the full SHA of the
-[latest commit](https://github.com/Humam-Taibeh/project-standards/commits/main) here:
+[latest commit](https://github.com/Humam-Taibeh/ProjectStandards/commits/main) here:
 
 ```yaml
 name: Standards
@@ -61,7 +61,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: Humam-Taibeh/project-standards@<commit-sha>
+      - uses: Humam-Taibeh/ProjectStandards@<commit-sha>
 ```
 
 `fetch-depth: 0` is needed so the new commits can be read. Change `main` if the default branch has another name.
